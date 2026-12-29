@@ -32,7 +32,10 @@ def load_user(user_id):
 def create_app():
     app = Flask(__name__)
 
-    app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///careschedule.db"
+    app.config["SQLALCHEMY_DATABASE_URI"] = os.getenv(
+          "DATABASE_URL", "sqlite:///careschedule.db"
+      )
+    app.config["SQLALCHEMY_ENGINE_OPTIONS"] = {"pool_pre_ping": True}
     app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
 
     app.config["SECRET_KEY"] = os.getenv(
