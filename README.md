@@ -2,6 +2,12 @@
 
 For detailed information about the application’s architecture, workflow, database models, and relationships, see the [System Design Documentation](docs/SYSTEM-DESIGN.md).
 
+## Project Management
+
+Project tasks and development progress were organized using Trello.
+
+🔗 [View the CareSchedule Trello Board](https://trello.com/b/0t3cjNv5/web-project-1)
+
 ---
 
 ## Installation and Local Setup
